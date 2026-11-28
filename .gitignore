@@ -6,3 +6,5 @@ SIGMA_data/
 .ipynb_checkpoints/
 __pycache__/
 .DS_Store
+# Office lock files
+~$*
