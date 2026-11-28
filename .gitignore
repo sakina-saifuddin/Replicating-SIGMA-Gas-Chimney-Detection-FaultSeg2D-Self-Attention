@@ -1,0 +1,8 @@
+# data and checkpoints are large; download the data with the notebooks
+*.zip
+*.npz
+*.pt
+SIGMA_data/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
